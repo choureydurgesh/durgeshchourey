@@ -87,7 +87,7 @@ The custom domains (`durgeshchourey.com` and `www`) are attached to the `durgesh
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/durgeshchourey) · [djchourey@gmail.com](mailto:djchourey@gmail.com) · Helmond, Netherlands
+[LinkedIn](https://www.linkedin.com/in/durgeshchourey) · [contact@durgeshchourey.com](mailto:contact@durgeshchourey.com) · [djchourey@gmail.com](mailto:djchourey@gmail.com) · Helmond, Netherlands
 
 ---
 

@@ -28,7 +28,7 @@
     clearTimeout(toastTimer);
     toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2600);
   }
-  var EMAIL = 'djchourey@gmail.com';
+  var EMAIL = 'contact@durgeshchourey.com';
   document.querySelectorAll('.js-copy').forEach(function (btn) {
     btn.addEventListener('click', function () {
       if (navigator.clipboard && navigator.clipboard.writeText) {
