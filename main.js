@@ -28,16 +28,17 @@
     clearTimeout(toastTimer);
     toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2600);
   }
-  var EMAIL = 'djchourey@gmail.com';
+  var EMAIL = 'contact@durgeshchourey.com';
   document.querySelectorAll('.js-copy').forEach(function (btn) {
     btn.addEventListener('click', function () {
+      var email = btn.getAttribute('data-email') || EMAIL;
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(EMAIL).then(
-          function () { showToast('Copied: ' + EMAIL); },
-          function () { showToast('Email: ' + EMAIL); }
+        navigator.clipboard.writeText(email).then(
+          function () { showToast('Copied: ' + email); },
+          function () { showToast('Email: ' + email); }
         );
       } else {
-        showToast('Email: ' + EMAIL);
+        showToast('Email: ' + email);
       }
     });
   });
